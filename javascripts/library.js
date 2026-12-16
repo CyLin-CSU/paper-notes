@@ -54,14 +54,12 @@
 
   function restore() {
     var p = new URLSearchParams(location.search);
-    var seq = ["group", "type"];
-    p.get("group") && p.get("group").split(",").forEach(function (v) {
-      var c = controls.filter(function (x) { return x.dataset.f === "group" && x.value === v; })[0];
-      if (c) c.checked = true;
-    });
-    p.get("type") && p.get("type").split(",").forEach(function (v) {
-      var c = controls.filter(function (x) { return x.dataset.f === "type" && x.value === v; })[0];
-      if (c) c.checked = true;
+    ["group", "type"].forEach(function (f) {
+      if (!p.has(f)) return;
+      var selected = p.getAll(f).join(",").split(",");
+      controls.forEach(function (c) {
+        if (c.dataset.f === f) c.checked = selected.indexOf(c.value) !== -1;
+      });
     });
     if (p.get("code") === "1") { var c1 = controls.filter(function (x) { return x.dataset.f === "code"; })[0]; c1 && (c1.checked = true); }
     if (p.get("doi") === "1") { var c2 = controls.filter(function (x) { return x.dataset.f === "doi"; })[0]; c2 && (c2.checked = true); }
@@ -76,7 +74,7 @@
   q && q.addEventListener("input", apply);
   var clear = document.getElementById("lib-clear");
   clear && clear.addEventListener("click", function () {
-    controls.forEach(function (c) { c.checked = true; });
+    controls.forEach(function (c) { c.checked = c.defaultChecked; });
     if (ymin) ymin.value = 2023;
     if (ymax) ymax.value = 2026;
     if (q) q.value = "";
