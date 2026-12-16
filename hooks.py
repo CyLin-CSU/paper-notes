@@ -177,7 +177,9 @@ def _render_paper_toolbar(html, page):
         links.append(f'<a href="{_esc(p["arxiv"])}">arXiv</a>')
     if p.get("code"):
         links.append(f'<a href="{_esc(p["code"])}">代码/项目</a>')
-    links.append(f'<a href="../evidence/?paper={_esc(paper_id)}">实验证据</a>')
+    if any(row["paper_id"] == paper_id for row in _load_json("evidence.json")):
+        evidence_path = posixpath.relpath("evidence", page.url)
+        links.append(f'<a href="{evidence_path}/?paper={_esc(paper_id)}">实验证据</a>')
     bibtex = json.dumps(_bibtex(p), ensure_ascii=False)
     title = json.dumps(p["title"], ensure_ascii=False)
     toolbar = (
