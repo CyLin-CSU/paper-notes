@@ -132,3 +132,18 @@ tags: [索引, 参考文献]
 | Frequency Principle | Comm. Comp. Phys. 2020 | TFM | 神经网络偏重低频、忽略高频的理论依据 |
 | Parameterizing Neural Power Spectra（FOOOF/FOOPLA） | Nature Neuroscience 2020 | JET · RF-GPT | EEG 幂律频谱（1/f^χ）与 aperiodic 背景的实证依据 |
 | [Chaddad et al. EEG Signal Processing: A Comprehensive Review](https://doi.org/10.3390/s23146434) | Sensors 23(14):6434（2023） | [本站精读](papers/reviews/chaddad-eeg-signal-processing-review.md) | 采集→去噪→特征→分类四阶段方法对照（去噪含公式+伪代码）；传统流水线视角，全文零处基础模型 |
+
+## DeepSeek 系列技术报告
+
+以下六份报告供 [DeepSeek 系列技术报告](topics/deepseek.md) 专题对照阅读，不计入本站精读篇数或 EEG 选集。日期为所读版本的 arXiv 提交日期。
+
+| 文献 | 署名 | 所读版本 | 专题关注点 |
+|---|---|---|---|
+| [DeepSeekMath: Pushing the Limits of Mathematical Reasoning in Open Language Models](https://arxiv.org/abs/2402.03300v3) | Zhihong Shao 等 | 2402.03300v3（2024-04-27） | 数学语料继续预训练与组相对策略优化（GRPO） |
+| [DeepSeek-V2: A Strong, Economical, and Efficient Mixture-of-Experts Language Model](https://arxiv.org/abs/2405.04434v5) | DeepSeek-AI | 2405.04434v5（2024-06-19） | 多头潜在注意力（MLA）压缩 KV 缓存，DeepSeekMoE 稀疏激活专家 |
+| [DeepSeek-V3 Technical Report](https://arxiv.org/abs/2412.19437v2) | DeepSeek-AI | 2412.19437v2（2025-02-18） | 专家负载均衡与多 token 预测 |
+| [DeepSeek-R1: Incentivizing Reasoning Capability in LLMs via Reinforcement Learning](https://arxiv.org/abs/2501.12948v2) | DeepSeek-AI | 2501.12948v2（2026-01-04） | R1-Zero 的纯强化学习与 R1 的多阶段训练 |
+| [DeepSeek-V4: Towards Highly Efficient Million-Token Context Intelligence](https://arxiv.org/abs/2606.19348v1) | DeepSeek-AI | 2606.19348v1（2026-04-26） | 组合 CSA 与 HCA 两种压缩注意力，处理百万 token 上下文 |
+| [DeepSeek-V4.1-Flash: Pushing the Limits of KV Cache Compression](https://arxiv.org/abs/2609.19969v1) | DeepSeek-AI | 2609.19969v1（2026-09-17） | CSA2 跨层复用 KV 缓存，配合 FP4 量化减少存储开销 |
+
+DeepSeek-R1 的期刊版以 [DeepSeek-R1 incentivizes reasoning in LLMs through reinforcement learning](https://doi.org/10.1038/s41586-025-09422-z) 为题，发表于 *Nature* 645, 633–638（2025）。

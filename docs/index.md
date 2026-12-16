@@ -4,11 +4,11 @@ title: 首页
 
 # ![CyLin-CSU](https://github.com/CyLin-CSU.png){ .h1-avatar } EEG 论文阅读笔记
 
-> CyLin-CSU · 精读 **31** 篇（2023–2026）· 按模型、任务和数据集查阅 EEG 论文笔记
+> CyLin-CSU · 精读 **34** 篇（2023–2026）· 按模型、任务和数据集查阅 EEG 论文笔记
 
 **[浏览论文](#papers)** ｜ **[方法对比](comparison.md)** ｜ **[主题专题](#topics)** ｜ **[从哪篇综述读起](blog-2023-2026.md#综述速览)** ｜ **[论文库筛选](library.md)** ｜ **[模型并排对比](models.md)** ｜ **[实验证据](evidence.md)**
 
-按任务直达：**看预训练目标** → [预训练范式对比](topics/pretraining.md) ｜ **找数据集下载与用途** → [数据集索引](datasets.md) ｜ **读预训练语料与报告规模** → [数据全景专题](topics/data-landscape.md) ｜ **读领域全景与争议** → [EEG 基础模型全景](landscape-2026.md) ｜ **读领域综述** → [综述与观点（4 篇）](#papers-reviews) ｜ **比通道适配方案** → [通道适配与多任务](topics/multi-task.md)
+按任务直达：**看预训练目标** → [预训练范式对比](topics/pretraining.md) ｜ **找数据集下载与用途** → [数据集索引](datasets.md) ｜ **读预训练语料与报告规模** → [数据全景专题](topics/data-landscape.md) ｜ **读领域全景与争议** → [EEG 基础模型全景](landscape-2026.md) ｜ **读领域综述** → [综述与观点（5 篇）](#papers-reviews) ｜ **比通道适配方案** → [通道适配与多任务](topics/multi-task.md)
 
 ## 论文库 {: #papers }
 
@@ -56,6 +56,7 @@ title: 首页
 | [EEG 预训练数据全景](topics/data-landscape.md) | 语料构成、域偏斜与规模瓶颈 |
 | [基座来源分析](topics/base-model.md) | 从零训练 vs 加载现成基座 |
 | [语音模型专题](topics/speech-models.md) | 语音解码轴线按 tokenization / pretraining / 下游任务横读 |
+| 技术报告 · [DeepSeek 系列技术报告](topics/deepseek.md) | 对照六份报告，梳理推理训练、模型架构与长上下文处理方法的演进。 |
 | [LoRA · 低秩适配](basics/lora.md) | 参数高效微调事实标准 |
 | [Attention 替代方案](basics/attention-alternatives.md) | 线性注意力 → Mamba-2 → 混合 → DSA |
 | [生成模型脉络](basics/generative-lineage.md) | ELBO / 去噪 / 速度场三代绕法 |
@@ -70,6 +71,8 @@ title: 首页
 <div class="ac-slot"><!-- ACTIVITY_CALENDAR --></div>
 
 <ul class="timeline" id="home-timeline" markdown>
+
+- **2026-12-16** · 新增「技术报告」专题，首篇 [DeepSeek 系列技术报告](topics/deepseek.md) 涵盖 DeepSeekMath、DeepSeek-V2、V3、R1、V4 和 V4.1-Flash。
 
 - **2026-11-20** · 新增 EEG2Rep 精读（KDD 2024，隐空间预测 + SSP 掩码）
 
@@ -148,6 +151,7 @@ title: 首页
 |---|---|
 | 精读论文 | 34 篇（EEG 基础模型 17 + 生成式模型 3 + 相关研究 9 + 综述与观点 5） |
 | 发表跨度 | 2023 – 2026 |
+| 专题 | 7 个（EEG 5 + 语音模型 1 + 技术报告 1） |
 | 涉及会议/期刊 | NeurIPS ×3 + 1 WS · ICLR ×6 · ICML ×1 · TNNLS ×1 · NMI ×1 · Nature Methods ×1 · TETCI ×1 · JNE ×2 · IEEE SPM ×1 · EJN ×1 · arXiv ×11（另基础页 ICLR 2022 / CS336） |
 
 

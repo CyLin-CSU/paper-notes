@@ -140,6 +140,8 @@ nav:
       - 基座来源分析: topics/base-model.md
   - 语音模型专题:
       - 语音解码与 Mel 谱建模: topics/speech-models.md
+  - 技术报告:
+      - DeepSeek 系列技术报告: topics/deepseek.md
   - EEG 基础模型选读: blog-2023-2026.md
   - EEG 基础模型全景 · 2026-11: landscape-2026.md
   - 论文库: library.md
