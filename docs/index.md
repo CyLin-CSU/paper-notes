@@ -4,7 +4,7 @@ title: 首页
 
 # ![CyLin-CSU](https://github.com/CyLin-CSU.png){ .h1-avatar } EEG 论文阅读笔记
 
-> CyLin-CSU · 精读 **34** 篇（2023–2026）· 按模型、任务和数据集查阅 EEG 论文笔记
+> CyLin-CSU · 精读 **35** 篇（2023–2026）· 按模型、任务和数据集查阅 EEG 论文笔记
 
 **[浏览论文](#papers)** ｜ **[方法对比](comparison.md)** ｜ **[主题专题](#topics)** ｜ **[从哪篇综述读起](blog-2023-2026.md#综述速览)** ｜ **[论文库筛选](library.md)** ｜ **[模型并排对比](models.md)** ｜ **[实验证据](evidence.md)**
 
@@ -12,17 +12,18 @@ title: 首页
 
 ## 论文库 {: #papers }
 
-完整 34 篇可筛选目录见 [论文库](library.md)（类型 / 分组 / 年份 / 代码与 DOI 可用性筛选，链接可复现筛选状态）；按字段并排比较见 [模型对比](models.md)。以下为各组入口与近期收录。
+完整 35 篇可筛选目录见 [论文库](library.md)（类型 / 分组 / 年份 / 代码与 DOI 可用性筛选，链接可复现筛选状态）；按字段并排比较见 [模型对比](models.md)。以下为各组入口与近期收录。
 
-### EEG 基础模型（17 篇） {: #papers-fm }
+### EEG 基础模型（18 篇） {: #papers-fm }
 
 - [EEG2Rep](papers/fm/eeg2rep.md) · KDD 2024 —— 隐空间预测 + SSP 语义保持掩码 + VICReg，LP 六数据集全第一
 - [NeurIPT](papers/fm/neuript.md) · arXiv 2025 —— 幅度感知掩码 + 深度递增 PMoE + 3D 电极嵌入，73.5M 激活参数
 - [REVE](papers/fm/reve.md) · NeurIPS 2025 —— 4D 傅里叶位置编码适配任意电极布局，61,415h 预训练（[模型卡](models.md)）
 - [Uni-NTFM](papers/fm/uni-ntfm.md) · ICLR 2026 —— 时域/频带功率双向交叉注意力 + 拓扑嵌入 + MoE
 - [CodeBrain](papers/fm/codebrain.md) · ICLR 2026 —— 时/频双码本解耦 + 多尺度 SSM 骨干
+- [Universal Brain Model](papers/fm/universal-brain-model.md) · Meta FAIR 公开稿 2026 —— EEG、MEG、iEEG、fMRI 和 fNIRS 共用一个 Transformer 编码器，预训练时预测被掩码的脑信号片段。
 
-全部 17 篇：[论文库 · EEG 基础模型](library.md?group=fm)；按维度横读见下方[主题专题](#topics)。
+全部 18 篇：[论文库 · EEG 基础模型](library.md?group=fm)；按维度横读见下方[主题专题](#topics)。
 
 ### 生成式模型（3 篇） {: #papers-generative }
 
@@ -71,6 +72,8 @@ title: 首页
 <div class="ac-slot"><!-- ACTIVITY_CALENDAR --></div>
 
 <ul class="timeline" id="home-timeline" markdown>
+
+- **2026-12-16** · 新增 [Universal Brain Model](papers/fm/universal-brain-model.md) 精读，介绍五种脑记录如何共享编码器，以及有刺激信息时如何联合预测刺激特征。
 
 - **2026-12-16** · 新增「技术报告」专题，首篇 [DeepSeek 系列技术报告](topics/deepseek.md) 涵盖 DeepSeekMath、DeepSeek-V2、V3、R1、V4 和 V4.1-Flash。
 
@@ -149,10 +152,10 @@ title: 首页
 
 | 统计项 | 数值 |
 |---|---|
-| 精读论文 | 34 篇（EEG 基础模型 17 + 生成式模型 3 + 相关研究 9 + 综述与观点 5） |
+| 精读论文 | 35 篇（EEG 基础模型 18 + 生成式模型 3 + 相关研究 9 + 综述与观点 5） |
 | 发表跨度 | 2023 – 2026 |
 | 专题 | 7 个（EEG 5 + 语音模型 1 + 技术报告 1） |
-| 涉及会议/期刊 | NeurIPS ×3 + 1 WS · ICLR ×6 · ICML ×1 · TNNLS ×1 · NMI ×1 · Nature Methods ×1 · TETCI ×1 · JNE ×2 · IEEE SPM ×1 · EJN ×1 · arXiv ×11（另基础页 ICLR 2022 / CS336） |
+| 论文来源 | NeurIPS ×4 · NeurIPS Workshop ×1 · ICLR ×6 · ICML ×1 · KDD ×1 · TNNLS ×1 · NMI ×1 · Nature Methods ×1 · TETCI ×1 · JNE ×2 · Sensors ×1 · IEEE SPM ×1 · EJN ×1 · arXiv ×12 · Meta FAIR 公开稿 ×1（另基础页 ICLR 2022 / CS336） |
 
 
 ## 留言板 {: #comments }

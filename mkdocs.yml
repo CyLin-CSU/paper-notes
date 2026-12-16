@@ -107,6 +107,7 @@ nav:
           - CodeBrain (ICLR 2026 · 解耦tokenizer): papers/fm/codebrain.md
           - NeuroDETR (arXiv 2026 · 事件token化): papers/fm/neurodetr.md
           - Uni-NTFM (ICLR 2026): papers/fm/uni-ntfm.md
+          - Universal Brain Model (Meta FAIR 公开稿 2026): papers/fm/universal-brain-model.md
       - 生成式模型:
           - JET (ICML 2026 · EEG 生成): papers/generative/jet.md
           - EEGDM (arXiv 2026 · 扩散表征): papers/generative/eegdm.md

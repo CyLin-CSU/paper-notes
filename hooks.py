@@ -148,6 +148,10 @@ def on_page_content(html, page, **kwargs):
 
 
 def _bibtex(p: dict) -> str:
+    # 优先采用作者提供的完整引用，保留条目类型、复姓和 LaTeX 重音。
+    override = DATA_DIR / "bibtex" / f"{p['paper_id']}.bib"
+    if override.is_file():
+        return override.read_text(encoding="utf-8").strip()
     fields = [f"title = {{{p['title']}}}",
               "author = {" + " and ".join(p.get("authors", [])) + "}",
               f"year = {{{p.get('year') or ''}}}"]
@@ -180,16 +184,16 @@ def _render_paper_toolbar(html, page):
     if any(row["paper_id"] == paper_id for row in _load_json("evidence.json")):
         evidence_path = posixpath.relpath("evidence", page.url)
         links.append(f'<a href="{evidence_path}/?paper={_esc(paper_id)}">实验证据</a>')
-    bibtex = json.dumps(_bibtex(p), ensure_ascii=False)
+    bibtex = _esc(_bibtex(p))
     title = json.dumps(p["title"], ensure_ascii=False)
     toolbar = (
         f'<div class="paper-toolbar" data-paper="{_esc(paper_id)}">'
         f'<span class="pt-links">{" · ".join(links)}</span>'
-        f'<button type="button" class="pt-cite" data-cite={bibtex}>复制引用</button>'
+        f'<button type="button" class="pt-cite" data-cite="{bibtex}">复制引用</button>'
         f'<button type="button" class="pt-save" data-title={title}>保存阅读</button>'
         f"</div>"
     )
-    return re.sub(r"(</h1>)", r"\1" + toolbar, html, count=1)
+    return html.replace("</h1>", "</h1>" + toolbar, 1)
 
 
 def _build_atom(site, config):

@@ -5,7 +5,7 @@ tags: [索引, 参考文献]
 
 # 参考文献索引
 
-三十四篇精读论文（含 EEG2Rep / NeurIPT / RF-GPT / JET / EEGMoE / LUNA / CBraMod / EEGDM / Not-All-EEG，及语音解码 / 时频方法 / 连接组学 / 视觉解码 / 基准评测 / 综述轴外的十篇）与「模型架构基础」分类引用的关键文献，按主题分类。"被引于"标注了哪些精读论文/页面用到它。
+本站收录了 [35 篇精读论文](library.md)。本页按主题整理精读笔记与「模型架构基础」引用的关键文献，「被引于」列链接到对应笔记或列出引用它的页面。
 
 四篇领域综述的完整引文与 DOI 见下方 [EEG 基础模型综述](#eeg-基础模型综述) 节；按阅读目的选入口请看[选读页的综述速览](blog-2023-2026.md#综述速览)。
 
@@ -85,6 +85,7 @@ tags: [索引, 参考文献]
 | Not-All-EEG | arXiv 2608.00048（2026-07） | [本站精读](papers/generative/not-all-eeg.md) | 位置自适应时间调度的流匹配 EEG 生成：EMA 误差图展开位置时间图（PATS）+ 因子化时空注意力 + 频率加权多分辨率频谱损失；对复现 JET 的 TS-FID 再降 40–62% |
 | REVE | NeurIPS 2025（arXiv 2510.21585） | [本站精读](papers/fm/reve.md) | 电极坐标与时间构建 4D 傅里叶位置编码，支持不同电极布局与序列长度；92 数据集 61,415h 预训练（剔除下游数据防泄漏）；MAE + 时空块掩码 + 全局 token 二次损失；10 任务微调平均较 CBraMod +2.5%（其表 2）；linear probing 均值 REVE-L 0.654 / CBraMod 0.501（其表 4，无池化列）；decoder 因隐私不发布 |
 | Uni-NTFM | ICLR 2026（arXiv 2509.24222） | [本站精读](papers/fm/uni-ntfm.md) | 逐电极时域/频带功率特征双向交叉注意力融合 + 拓扑嵌入 + MoE Transformer 的统一 EEG 表示模型 |
+| Banville et al. [Universal Brain Model: a unified architecture to scale with human brain activity](https://github.com/facebookresearch/universal-brain/blob/main/paper/universal_brain_model.pdf) | [Meta FAIR](https://aidemos.atmeta.com/universal-brain/) 公开稿（2026） | [本站精读](papers/fm/universal-brain-model.md) | 五种脑记录共享一个 Transformer 编码器。解码器预测被掩码的脑信号片段，有对应刺激时还预测刺激特征。 |
 | Défossez et al.（语音感知解码） | Nature Machine Intelligence 2023 | [本站精读](papers/survey/defossez-speech.md) | 非侵入语音解码奠基作：卷积 brain module 对齐 wav2vec 2.0（CLIP 式对比），3 秒 MEG 千余候选 zero-shot 检索；多被试联合训练只靠一个被试矩阵 |
 | SSM2Mel | arXiv 2501.10402（2025） | [本站精读](papers/survey/ssm2mel.md) | Mamba+MHSA 交替骨干从 EEG 回归连续语音 mel 谱；ESM 被试嵌入调制 + S4-UNet 局部预提取，SparrKULee 基准 |
 | LTFT（可学习时频变换） | IEEE TETCI 2026 | [本站精读](papers/survey/learnable-tf.md) | 逐频率自由复值窗口端到端训练（Wirtinger 共轭梯度），STFT/CWT/S 变换皆特例——频域学习从损失端搬进变换核 |
